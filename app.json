@@ -1,4 +1,6 @@
 {
   "name": "myfirstnativeproject",
-  "displayName": "myfirstnativeproject"
+  "displayName": "myfirstnativeproject",
+  "plugins": []
 }
+
